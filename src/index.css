@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+  font-family: 'IRANSans';
+  src: url('/fonts/IRANSansXFaNum.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* For IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'IRANSans', sans-serif;
+  direction: rtl;
+}
+
+@theme {
+  --color-primary: #017785;
+  --color-black-50: #D2D1D1;
+  --color-black-100: #909090;
+  --color-black-200: #505050;
+  --color-black-eb: #EBEBEB;
+  --color-primary-shade02: #79BEC6;
+  --color-primary-disabled: #BFD5D8;
+  --color-error: #E14856;
+  --color-error-light: #F8DEE1;
+  --color-warning-500: #FC9C2E;
+  --color-warning-50: #FEF7EA;
+  --radius-15: 15px;
+  --radius-10: 10px;
+  --radius-5: 5px;
+}
